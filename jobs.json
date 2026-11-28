@@ -143,14 +143,14 @@
     "id": "6auY6ZuE6Yar5a245aSn5a24fOmrmOmbhOmGq+WtuOWkp+WtuOWBpeW6t+enkeWtuOmZouiBt+iDveayu+eZguWtuOezu+iqoOW+teWwiOahiOaIlue3qOWItuWFp+WKqeeQhuaVmeaOiOWQq+S7peS4ijHlkI3mlLbku7bmiKrmraLml6UxMTblubQx5pyIMjnml6V8MjAyNi0xMS0yNg==",
     "title": "高雄醫學大學健康科學院職能治療學系誠徵專案或編制內助理教授(含)以上1名 (收件截止日：116年1月29日)",
     "school": "高雄醫學大學",
-    "dept": "健康科",
+    "dept": "職能治療學系",
     "date": "2026-11-26",
-    "deadline": "-",
+    "deadline": "2027-01-29",
     "type": "project",
-    "source": "NSTC",
-    "link": "https://reurl.cc/OQxWnr",
+    "source": "MOE",
+    "link": "https://tjn.moe.edu.tw/EduJin/Opening/Detail?num=31666",
     "tags": [
-      "高雄市"
+      "高雄市三民區"
     ]
   },
   {
@@ -627,6 +627,32 @@
     "link": "https://www.nstc.gov.tw/folksonomy/detail/ce3dcd8d-6fd4-4c3e-b822-49e83e534076?l=ch",
     "tags": [
       "臺北市"
+    ]
+  },
+  {
+    "id": "5b615omNIOaYjuaWsOWtuOagoeiyoeWcmOazleS6uuaYjuaWsOenkeaKgOWkp+WtuHzlvrXmiY3mmI7mlrDlrbjmoKHosqHlnJjms5XkurrmmI7mlrDnp5HmioDlpKflrbjlnJ/mnKjlt6XnqIvoiIfnkrDlooPos4fmupDnrqHnkIbns7voqqDlvrXlsIjku7vmlZnluKvmiKroh7MxMTXlubQxMuaciDjml6XmraJ8MjAyNi0xMS0yNg==",
+    "title": "【徵才】明新學校財團法人明新科技大學土木工程與環境資源管理系誠徵專任教師截至115年12月8日止",
+    "school": "徵才 明新學校財團法人明新科技大學",
+    "dept": "土木工程與環境資源管理系",
+    "date": "2026-11-26",
+    "deadline": "-",
+    "type": "faculty",
+    "source": "NSTC",
+    "link": "https://admin.must.edu.tw/news/page.aspx?UnitID=76&id=32822",
+    "tags": []
+  },
+  {
+    "id": "5ZyL56uL5Lit5q2j5aSn5a24fOWci+eri+S4reato+Wkp+WtuOeuoeeQhuWtuOmZouW+teaxguiyoeWLmemHkeiejeWtuOezu+ezu+S4u+S7u+WAmemBuOS6uuWVn+S6i+esrDPmrKHlu7bplbflhazlkYp8MjAyNi0xMS0yNg==",
+    "title": "國立中正大學管理學院徵求財務金融學系系主任候選人啟事 (第3次延長公告)",
+    "school": "國立中正大學",
+    "dept": "管理學院",
+    "date": "2026-11-26",
+    "deadline": "-",
+    "type": "other",
+    "source": "NSTC",
+    "link": "https://www.nstc.gov.tw/folksonomy/detail/741ea30a-f77c-4204-ae47-7d94413521f6?l=ch",
+    "tags": [
+      "嘉義縣"
     ]
   },
   {
@@ -8269,34 +8295,6 @@
     "link": "https://www.nstc.gov.tw/folksonomy/detail/c6c519c0-5878-4099-8f08-d27c1241c310?l=ch",
     "tags": [
       "臺北市"
-    ]
-  },
-  {
-    "id": "5ZyL56uL5a6c6Jit5aSn5a24fOWci+WunOWkp+WtuOmAmuaVmeiCsuS4reW/g+W+teiBmOWwiOS7u+aVmeW4q+WFrOWRinwyMDI2LTExLTAz",
-    "title": "國立宜蘭大學通識教育中心徵聘「專任教師」公告",
-    "school": "國立宜蘭大學",
-    "dept": "通識教育中心",
-    "date": "2026-11-03",
-    "deadline": "2027-02-22",
-    "type": "faculty",
-    "source": "MOE",
-    "link": "https://tjn.moe.edu.tw/EduJin/Opening/Detail?num=31229",
-    "tags": [
-      "宜蘭縣宜蘭市"
-    ]
-  },
-  {
-    "id": "5ZyL56uL5pqo5Y2X5ZyL6Zqb5aSn5a24fOWci+eri+aaqOWNl+Wci+mam+Wkp+WtuOirruWVhuW/g+eQhuiIh+S6uuWKm+izh+a6kOeZvOWxleWtuOezu+iqoOW+teWwiOS7u+aVmeW4q3wyMDI2LTExLTAz",
-    "title": "國立暨南國際大學諮商心理與人力資源發展學系 誠徵專任教師",
-    "school": "國立暨南國際大學",
-    "dept": "諮商心理與人力資源發展學系",
-    "date": "2026-11-03",
-    "deadline": "-",
-    "type": "faculty",
-    "source": "NSTC",
-    "link": "https://www.nstc.gov.tw/folksonomy/detail/3da66bd7-0bfc-4557-b2f7-55889aeaceb6?l=ch",
-    "tags": [
-      "南投縣"
     ]
   }
 ]
