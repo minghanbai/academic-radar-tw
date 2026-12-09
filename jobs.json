@@ -1,5 +1,89 @@
 [
   {
+    "id": "6Z2c5a6c5aSn5a24fOmdnOWunOWkp+WtuOingOWFieS6i+alreWtuOezu+iqoOW+teWwiOahiOe0hOiBmOaVmeW4qzHlkI18MjAyNi0xMi0wOQ==",
+    "title": "靜宜大學觀光事業學系誠徵專案約聘教師1名",
+    "school": "靜宜大學",
+    "dept": "觀光事業學系",
+    "date": "2026-12-09",
+    "deadline": "2026-12-23",
+    "type": "project",
+    "source": "MOE",
+    "link": "https://tjn.moe.edu.tw/EduJin/Opening/Detail?num=31797",
+    "tags": [
+      "臺中市沙鹿區"
+    ]
+  },
+  {
+    "id": "5ZyL56uL6auY6ZuE56eR5oqA5aSn5a24fOWci+eri+mrmOmbhOenkeaKgOWkp+WtuOacg+ioiOizh+ioiuezu+W+teWwiOS7u+iBmOaVmeW4q+WFrOWRinwyMDI2LTEyLTA5",
+    "title": "國立高雄科技大學會計資訊系徵專任聘教師公告",
+    "school": "國立高雄科技大學",
+    "dept": "會計資訊系",
+    "date": "2026-12-09",
+    "deadline": "2027-02-12",
+    "type": "faculty",
+    "source": "MOE",
+    "link": "https://tjn.moe.edu.tw/EduJin/Opening/Detail?num=31799",
+    "tags": [
+      "高雄市燕巢區"
+    ]
+  },
+  {
+    "id": "5Lit5Y6f5aSn5a24fOS4reWOn+Wkp+WtuOe+juWci+WogeWkp+WvhueIvueTpuWfuuWIhuagoembu+apn+iIh+izh+ioiuW3peeoi+mbmeWtuOWjq+WtuOS9jeWtuOeoi+W+teiBmOWwiOS7u+WKqeeQhuaVmeaOiOWQq+S7peS4ijHlkI18MjAyNi0xMi0wOQ==",
+    "title": "【中原大學美國威大密爾瓦基分校電機與資訊工程雙學士學位學程】徵聘專任助理教授(含)以上1名",
+    "school": "中原大學",
+    "dept": "人事室",
+    "date": "2026-12-09",
+    "deadline": "2027-02-22",
+    "type": "faculty",
+    "source": "MOE",
+    "link": "https://tjn.moe.edu.tw/EduJin/Opening/Detail?num=31798",
+    "tags": [
+      "桃園市中壢區"
+    ]
+  },
+  {
+    "id": "5Lit6Ie656eR5oqA5aSn5a24fOS4reiHuuenkeaKgOWkp+WtuOiqoOW+temGq+WtuOW9seWDj+aaqOaUvuWwhOenkeWtuOezu+WKqeeQhuaVmeaOiOe0muWQq+S7peS4iuWwiOahiOaVmeW4qzHlkI3oh7MxMTYyMjDmiJbogZjku7vpoY3mu7/ngrrmraJ8MjAyNi0xMi0wOQ==",
+    "title": "中臺科技大學誠徵醫學影像暨放射科學系助理教授級(含以上)專案教師1名(至116/2/20或聘任額滿為止)",
+    "school": "中臺科技大學",
+    "dept": "醫學影像暨放射科學系",
+    "date": "2026-12-09",
+    "deadline": "2027-02-20",
+    "type": "project",
+    "source": "MOE",
+    "link": "https://tjn.moe.edu.tw/EduJin/Opening/Detail?num=31795",
+    "tags": [
+      "臺中市北屯區"
+    ]
+  },
+  {
+    "id": "6LyU6Iux56eR5oqA5aSn5a24fOi8lOiLseenkeaKgOWkp+WtuOWtuOWjq+W+jOitt+eQhuezu+iqoOW+teWFt+WFp+Wkluitt+eQhuWtuOWFkuenkeitt+eQhuWtuOekvuWNgOitt+eQhuWtuOWfuuekjumGq+WtuOS5i+mDqOWumuWKqeeQhuaVmeaOiOWQq+S7peS4iuWwiOS7u+ahiOW4q+izhzHlkI0xMTXlubQxMuaciDE45pel5oiq5q2i5pS25Lu2fDIwMjYtMTItMDk=",
+    "title": "輔英科技大學學士後護理系誠徵具內外護理學、兒科護理學、社區護理學、基礎醫學之部定助理教授（含）以上專任（案）師資 1 名 （115年12月18日截止收件)",
+    "school": "輔英科技大學",
+    "dept": "學士後護理系",
+    "date": "2026-12-09",
+    "deadline": "2026-12-18",
+    "type": "faculty",
+    "source": "MOE",
+    "link": "https://tjn.moe.edu.tw/EduJin/Opening/Detail?num=31796",
+    "tags": [
+      "高雄市大寮區"
+    ]
+  },
+  {
+    "id": "5ZyL56uL6auY6ZuE5bir56+E5aSn5a24fOWci+eri+mrmOmbhOW4q+evhOWkp+WtuOiPr+iqnuaWh+aVmeWtuOeglOeptuaJgOW+teiBmOWwiOahiOaVmeW4q+WFrOWRinwyMDI2LTEyLTA5",
+    "title": "國立高雄師範大學華語文教學研究所徵聘專案教師公告",
+    "school": "國立高雄師範大學",
+    "dept": "華語文教學研究所",
+    "date": "2026-12-09",
+    "deadline": "2027-02-28",
+    "type": "project",
+    "source": "MOE",
+    "link": "https://tjn.moe.edu.tw/EduJin/Opening/Detail?num=31793",
+    "tags": [
+      "高雄市苓雅區"
+    ]
+  },
+  {
     "id": "5ZyL56uL5pqo5Y2X5ZyL6Zqb5aSn5a24fOWci+eri+aaqOWNl+Wci+mam+Wkp+WtuOingOWFieS8kemWkuiIh+mkkOaXheeuoeeQhuWtuOezu+W+teiBmOWwiOS7u+aVmeW4q+WFrOWRinwyMDI2LTEyLTA4",
     "title": "國立暨南國際大學觀光休閒與餐旅管理學系 徵聘專任教師公告",
     "school": "國立暨南國際大學",
@@ -280,6 +364,20 @@
     ]
   },
   {
+    "id": "6YCi55Sy5aSn5a24fOmAoueUsuWkp+WtuOizh+ioiumbu+apn+WtuOmZouizh+ioiuW3peeoi+WtuOezu+WwiOS7u+WKqeeQhuaVmeaOiOWQq+S7peS4iuaIlue0hOiBmOWwiOS7u+WKqeeQhuaVmeaOiOWQq+S7peS4ijHlkI18MjAyNi0xMi0wNw==",
+    "title": "逢甲大學/資訊電機學院/資訊工程學系/專任助理教授(含以上)或約聘專任助理教授(含以上)1名",
+    "school": "逢甲大學",
+    "dept": "資訊電機學院/資訊工程學系",
+    "date": "2026-12-07",
+    "deadline": "2027-02-28",
+    "type": "project",
+    "source": "MOE",
+    "link": "https://tjn.moe.edu.tw/EduJin/Opening/Detail?num=31800",
+    "tags": [
+      "臺中市西屯區"
+    ]
+  },
+  {
     "id": "5ZyL56uL5ZiJ576p5aSn5a24fOWci+eri+WYiee+qeWkp+WtuOi+sualreeUn+eJqeenkeaKgOWtuOezuzExNuWtuOW5tOW6puesrDHlrbjmnJ/lvrXogZjlsIjku7vliqnnkIbmlZnmjojlkKvku6XkuIrmlZnluKsx5ZCNfDIwMjYtMTItMDQ=",
     "title": "國立嘉義大學農業生物科技學系116學年度第1學期徵聘專任助理教授(含)以上教師1名",
     "school": "國立嘉義大學",
@@ -442,7 +540,7 @@
     "deadline": "2027-02-22",
     "type": "faculty",
     "source": "MOE",
-    "link": "https://tjn.moe.edu.tw/EduJin/Opening/Detail?num=31738",
+    "link": "https://tjn.moe.edu.tw/EduJin/Opening/Detail?num=31735",
     "tags": [
       "臺南市東區"
     ]
@@ -8205,104 +8303,6 @@
     "link": "https://scuphi.pph.scu.edu.tw/news_detail/45",
     "tags": [
       "臺北市"
-    ]
-  },
-  {
-    "id": "6YCi55Sy5aSn5a24fOmAoueUsuWkp+WtuOizh+ioiumbu+apn+WtuOmZoumbu+apn+W3peeoi+WtuOezu+WwiOS7u+WKqeeQhuaVmeaOiOWQq+S7peS4iuaIlue0hOiBmOWwiOS7u+WKqeeQhuaVmeaOiOWQq+S7peS4ijHlkI3mmbrmhafog73mupDoiIfpm7vlipvns7vntbHnrYnpoJjln598MjAyNi0xMS0wNg==",
-    "title": "逢甲大學/資訊電機學院/電機工程學系/專任助理教授(含以上)或約聘專任助理教授(含以上)1名_智慧能源與電力系統等領域",
-    "school": "逢甲大學",
-    "dept": "資訊電機學院",
-    "date": "2026-11-06",
-    "deadline": "-",
-    "type": "project",
-    "source": "NSTC",
-    "link": "https://www.nstc.gov.tw/folksonomy/detail/8a61ac54-44c6-4f62-a485-ef54ad9b7e9d?l=ch",
-    "tags": [
-      "臺中市"
-    ]
-  },
-  {
-    "id": "5ZyL56uL5Lit5aSu5aSn5a24fOWci+eri+S4reWkruWkp+WtuOizh+ioiueuoeeQhuWtuOezu+iqoOW+teWwiOS7u+aVmeW4q+aVuOWQjXwyMDI2LTExLTA2",
-    "title": "國立中央大學資訊管理學系誠徵專任教師數名",
-    "school": "國立中央大學",
-    "dept": "資訊管理學系",
-    "date": "2026-11-06",
-    "deadline": "-",
-    "type": "faculty",
-    "source": "NSTC",
-    "link": "https://www.nstc.gov.tw/folksonomy/detail/8e7f2b28-f852-489e-b969-0d086cd36cf1?l=ch",
-    "tags": [
-      "桃園市"
-    ]
-  },
-  {
-    "id": "6YCi55Sy5aSn5a24fOmAoueUsuWkp+WtuOWVhuWtuOmZoue2k+a/n+WtuOezu+WwiOS7u+WKqeeQhuaVmeaOiOWQq+S7peS4iuaIlue0hOiBmOWwiOS7u+WKqeeQhuaVmeaOiOWQq+S7peS4ijHlkI18MjAyNi0xMS0wNg==",
-    "title": "逢甲大學/商學院/經濟學系/專任助理教授(含以上)或約聘專任助理教授(含以上)1名",
-    "school": "逢甲大學",
-    "dept": "商學院",
-    "date": "2026-11-06",
-    "deadline": "-",
-    "type": "project",
-    "source": "NSTC",
-    "link": "https://www.nstc.gov.tw/folksonomy/detail/a377b937-514c-4f86-97b0-5863b09a64c5?l=ch",
-    "tags": [
-      "臺中市"
-    ]
-  },
-  {
-    "id": "6YCi55Sy5aSn5a24fOmAoueUsuWkp+WtuOWVhuWtuOmZouacg+ioiOWtuOezu+WwiOS7u+WKqeeQhuaVmeaOiOWQq+S7peS4iuaIlue0hOiBmOWwiOS7u+WKqeeQhuaVmeaOiOWQq+S7peS4ijHlkI0xMTblubQ45pyIMeaXpei1t+iBmHwyMDI2LTExLTA2",
-    "title": "逢甲大學/商學院/會計學系/專任助理教授(含以上)或約聘專任助理教授(含以上)1名116年8月1日起聘",
-    "school": "逢甲大學",
-    "dept": "商學院",
-    "date": "2026-11-06",
-    "deadline": "-",
-    "type": "project",
-    "source": "NSTC",
-    "link": "https://www.nstc.gov.tw/folksonomy/detail/b7e4ddb4-19f0-46cc-a9da-49f77114b201?l=ch",
-    "tags": [
-      "臺中市"
-    ]
-  },
-  {
-    "id": "5ZyL56uL6Ie65Lit5pWZ6IKy5aSn5a24fOWci+eri+iHuuS4reaVmeiCsuWkp+WtuOaVmeiCsuWtuOezu+aWsOiBmOWFt+acieiqsueoi+iIh+aVmeWtuOWwiOmVt+WwiOS7u+WKqeeQhuaVmeaOiOWQq+S7peS4ijHlkI18MjAyNi0xMS0wNg==",
-    "title": "國立臺中教育大學教育學系新聘具有課程與教學專長專任助理教授(含)以上1名",
-    "school": "國立臺中教育大學",
-    "dept": "教育學系",
-    "date": "2026-11-06",
-    "deadline": "-",
-    "type": "faculty",
-    "source": "NSTC",
-    "link": "https://2023ntcu.ntcu.edu.tw/Tag/PostDoc?ID=14314",
-    "tags": [
-      "臺中市"
-    ]
-  },
-  {
-    "id": "5ZyL56uL6Ie65Lit5pWZ6IKy5aSn5a24fOWci+eri+iHuuS4reaVmeiCsuWkp+WtuOaVmeiCsuWtuOezu+aWsOiBmOWFt+acieaVmeiCsuekvuacg+WtuOWwiOmVt+WwiOS7u+WKqeeQhuaVmeaOiOWQq+S7peS4ijHlkI18MjAyNi0xMS0wNg==",
-    "title": "國立臺中教育大學教育學系新聘具有教育社會學專長專任助理教授(含)以上1名",
-    "school": "國立臺中教育大學",
-    "dept": "教育學系",
-    "date": "2026-11-06",
-    "deadline": "-",
-    "type": "faculty",
-    "source": "NSTC",
-    "link": "https://2023ntcu.ntcu.edu.tw/Tag/PostDoc?ID=14313",
-    "tags": [
-      "臺中市"
-    ]
-  },
-  {
-    "id": "5a+m6LiQ5aSn5a24fOWvpui4kOWkp+WtuOmrmOmbhOagoeWNgOizh+ioiueuoeeQhuWtuOezu+iqoOW+teWwiOahiOWwiOaKgOaVmeW4qzHlkI18MjAyNi0xMS0wNQ==",
-    "title": "實踐大學高雄校區資訊管理學系誠徵專案專技教師1名",
-    "school": "實踐大學",
-    "dept": "人力資源室",
-    "date": "2026-11-05",
-    "deadline": "2026-12-10",
-    "type": "project",
-    "source": "MOE",
-    "link": "https://tjn.moe.edu.tw/EduJin/Opening/Detail?num=31253",
-    "tags": [
-      "高雄市內門區"
     ]
   }
 ]
