@@ -521,12 +521,12 @@
     "school": "中山醫學大學",
     "dept": "牙醫學系",
     "date": "2026-12-22",
-    "deadline": "2027-05-15",
+    "deadline": "-",
     "type": "faculty",
-    "source": "MOE",
-    "link": "https://tjn.moe.edu.tw/EduJin/Opening/Detail?num=31891",
+    "source": "NSTC",
+    "link": "https://www.nstc.gov.tw/folksonomy/detail/b5185f52-d022-456a-bb29-7cda907545c5?l=ch",
     "tags": [
-      "臺中市南區"
+      "臺中市"
     ]
   },
   {
@@ -691,6 +691,20 @@
     "link": "https://ipmb.sinica.edu.tw/ch/recruitment/180",
     "tags": [
       "臺北市"
+    ]
+  },
+  {
+    "id": "6ZW35bqa5aSn5a24fOmVt+W6muWkp+WtuOeUn+mGq+ezu+mZs+aAoeWpt+iAgeW4q+Wvpumpl+WupOiqoOW+teeiqeWjq+e0muWwiOS7u+eglOeptuWKqeeQhjHlkI3lj4rljZrlo6vlvoznoJTnqbblk6F8MjAyNi0xMi0yMg==",
+    "title": "長庚大學生醫系陳怡婷老師實驗室 誠徵碩士級專任研究助理1名 及 博士後研究員",
+    "school": "長庚大學",
+    "dept": "生醫系",
+    "date": "2026-12-22",
+    "deadline": "-",
+    "type": "postdoc",
+    "source": "NSTC",
+    "link": "https://www.nstc.gov.tw/folksonomy/detail/3e1b1baf-2d7e-4fc5-b3df-98063ee2f409?l=ch",
+    "tags": [
+      "桃園市"
     ]
   },
   {
@@ -8303,20 +8317,6 @@
     "link": "https://tjn.moe.edu.tw/EduJin/Opening/Detail?num=31435",
     "tags": [
       "新北市板橋區"
-    ]
-  },
-  {
-    "id": "5ZyL56uL6Ie65YyX6Jed6KGT5aSn5a24fOWci+eri+iHuuWMl+iXneihk+Wkp+WtuOmfs+aoguWtuOezu+W+teiBmOmLvOeQtOWwiOS7u+aVmeW4q+WFrOWRinwyMDI2LTExLTEy",
-    "title": "國立臺北藝術大學音樂學系徵聘鋼琴專任教師公告",
-    "school": "國立臺北藝術大學",
-    "dept": "音樂學系",
-    "date": "2026-11-12",
-    "deadline": "2027-02-01",
-    "type": "faculty",
-    "source": "MOE",
-    "link": "https://tjn.moe.edu.tw/EduJin/Opening/Detail?num=31430",
-    "tags": [
-      "臺北市北投區"
     ]
   }
 ]
